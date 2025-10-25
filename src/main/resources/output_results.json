@@ -1,0 +1,52 @@
+{"results": [{
+    "prim": {
+        "mst_edges": [
+            {
+                "weight": 1,
+                "from": "A",
+                "to": "B"
+            },
+            {
+                "weight": 2,
+                "from": "B",
+                "to": "C"
+            },
+            {
+                "weight": 4,
+                "from": "B",
+                "to": "D"
+            }
+        ],
+        "total_cost": 7,
+        "execution_time_ms": 13.5689,
+        "operations_count": 4
+    },
+    "input_stats": {
+        "vertices": 4,
+        "edges": 5
+    },
+    "kruskal": {
+        "mst_edges": [
+            {
+                "weight": 1,
+                "from": "A",
+                "to": "B"
+            },
+            {
+                "weight": 2,
+                "from": "B",
+                "to": "C"
+            },
+            {
+                "weight": 4,
+                "from": "B",
+                "to": "D"
+            }
+        ],
+        "total_cost": 7,
+        "execution_time_ms": 1.6674,
+        "operations_count": 5
+    },
+    "check": "✅ MST costs match",
+    "graph_id": 1
+}]}
